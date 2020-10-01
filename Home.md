@@ -1,0 +1,2 @@
+Welcome to the cargoshuttle wiki!
+We are developing an application for helping helping small time bussiness owners in mid tier and low tier cities in India to get access to fast and safer transportation and logistics services. This is will also help transporting company owners to reach wider customer base.
